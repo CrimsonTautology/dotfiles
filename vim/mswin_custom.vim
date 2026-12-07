@@ -120,6 +120,10 @@ onoremap á <C-C>gggH<C-O>G
 snoremap á <C-C>gggH<C-O>G
 xnoremap á <C-C>ggVG
 
+" change tag finding logic to support WSL paths
+set tags-=tags;~ tags-=.git/tags;~
+set tags^=tags;,.git/tags;
+
 " restore 'cpoptions'
 set cpo&
 let &cpoptions = s:save_cpo
