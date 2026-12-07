@@ -29,7 +29,7 @@ gvim() {
     for f in "$@"; do
         win_paths+=("$(wslpath -w "$f")")
     done
-    $GVIM_BIN --remote-tab-silent "${win_paths[@]}" &>/dev/null & disown
+    "$GVIM_BIN" --remote-tab-silent "${win_paths[@]}" &>/dev/null & disown
 }
 complete -f gvim
 
